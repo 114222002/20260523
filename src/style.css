@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: sans-serif;
+}
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 300px;
+}
+.tag {
+  background: #f1f2f6;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin: 0 4px;
+  font-size: 0.8rem;
+}
+button {
+  background: #764ba2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-top: 20px;
+  cursor: pointer;
+}
